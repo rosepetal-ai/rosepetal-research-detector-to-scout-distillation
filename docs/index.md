@@ -158,4 +158,4 @@ The repository does not include the teachers, their predictions, the paper's ima
 
 ## License
 
-The repository's `LICENSE` file reads: "License: TBD by the authors. No license is granted until the authors select and publish one."
+The code is under a dual licence: the [GNU AGPLv3](https://www.gnu.org/licenses/agpl-3.0.html), or the Rosepetal Enterprise License for organizations that need other terms (licensing@rosepetal.ai). The repository's `LICENSE` file has the full statement. The paper keeps the terms on its first page.
