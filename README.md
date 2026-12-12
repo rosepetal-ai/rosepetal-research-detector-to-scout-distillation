@@ -434,7 +434,7 @@ rosepetal-research-detector-to-scout-distillation/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── LICENSE                  # License: TBD by the authors
+└── LICENSE                  # Dual licence: AGPLv3 or Rosepetal Enterprise License
 ```
 
 **Troubleshooting**
@@ -462,3 +462,13 @@ rosepetal-research-detector-to-scout-distillation/
 | [Paper results](docs/results.md) | Every measurement of the paper with its protocol and limits |
 
 The same pages are published at <https://docs.rosepetal.ai/research/detector-to-scout>.
+
+## License
+
+Detector-to-Scout Distillation is available under a dual licensing model:
+
+- **Open Source License:** [GNU AGPLv3](LICENSE).
+- **Commercial License:** the Rosepetal Enterprise License, available upon request for organizations requiring
+  alternative licensing terms.
+
+For commercial licensing inquiries, please contact licensing@rosepetal.ai. The paper keeps the terms on its first page.
