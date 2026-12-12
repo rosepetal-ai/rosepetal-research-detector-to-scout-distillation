@@ -21,7 +21,7 @@ This repository is the companion code of the paper *Boxes to Scores: Distilling 
 
 *Figure 1 of the paper: the pipeline as implemented.*
 
-Read the paper: [Boxes to Scores (PDF)](./paper.pdf).
+Read the paper: [Boxes to Scores (PDF)](./paper.pdf). The paper is © Rosepetal S.L.: it may be read, cited and shared unmodified, with attribution, for non-commercial research and teaching, as the notice on its first page says.
 
 The pipeline has three stages, one command each:
 
